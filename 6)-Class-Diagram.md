@@ -1,1 +1,1 @@
-This portrays the class diagram.
+This consists the class diagram.
