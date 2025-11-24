@@ -1,4 +1,4 @@
-## **DESIGN PATTERNS:**
+**DESIGN PATTERNS:**
 
 Our group implemented three design patterns in our Jeopardy game.
 
@@ -8,4 +8,4 @@ Secondly, the Strategy pattern was used as means of separating the different typ
 
 Thirdly, the Composite pattern was used to display the different categories available to the players. Each Question was a leaf and a Category would consist of related Question components.
 
-## **SOLID PRINCIPLES:**
+**SOLID PRINCIPLES:**
