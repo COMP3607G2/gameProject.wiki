@@ -5,7 +5,7 @@ Firstly, the Observer pattern was used to simulate how different displays for ea
 
 Secondly, the Strategy pattern was used as means of separating the different types of readers. Aligning with the Open/Closed Principle, we segregated reader classes for XML, JSON and CSV files by creating a common interface and then encapsulating each class with a similar method so they can be interchangeable with one another.
 
-Thirdly, the Composite pattern was used to display the different categories available to the players. Each Question was a leaf and a Category would consist of related Question components.
+Thirdly, the Composite pattern was used to display the different categories available to the players. Each Question was a leaf and a Category would consist of related Question components. It was used to identify if all questions are answered in a particular category, so players would be aware which categories not to choose from.
 
 # **SOLID PRINCIPLES**
 The first SOLID principle is Single Responsibility. This ensures each class has one responsibility, to prevent any coupling that would make changes to the respective classes easier and would make code much easier to maintain, debug and maintain. In the game, the Reader classes have the responsibility of reading the respective files and the Writer classes have the responsibility of writing to the respective files.
