@@ -17,7 +17,7 @@ Run in the terminal of the IDE
 * mvn clean compile
 
 ### 5. Run the Game
-Select the run command in the IDE
+Select the run command in the Runner class in the IDE
 
 # Playing the game
 ### 1. Choose input file format
