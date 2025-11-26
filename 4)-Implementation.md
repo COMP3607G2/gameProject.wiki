@@ -35,3 +35,13 @@ Select the run command in the IDE
 
 ### 4. Choose report format
 * Options are PDF, TXT and DOC
+
+# Testing
+### To run tests ensure that terminal is open to the game folder by either opening the terminal by right clicking pom.xml and selecting "Open in Integrated Terminal. " or run the following command
+* cd game
+
+### Once this is done the test can be run by entering the following command
+* mvn test
+
+### If any issue is seen with running the test run the following and re-enter the above test command
+* mvn clean compile
